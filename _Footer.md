@@ -1,1 +1,1 @@
-Made with love and sincere effort. If you liked the initiative, do star the project or suggest changes, if any that you want. 
+Made with <3 and sincere effort. If you liked the initiative, do star the project or suggest changes, if any that you want. 
