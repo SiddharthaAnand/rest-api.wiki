@@ -1,1 +1,3 @@
-Welcome to the rest-api wiki!
+Welcome to the rest-api home page which provides data for analysis wiki!
+
+Thank you for visiting this page and this repository. It is a work in progress although I have fully tried to explain this project in the places possible. You can visit the [README.md](https://github.com/SiddharthaAnand/rest-api/blob/master/README.md) file or the [wiki](https://github.com/SiddharthaAnand/rest-api/wiki/Designing-REST-API) page for further understanding as what were the reasons that led to the birth of this project and the current status of the project. 
