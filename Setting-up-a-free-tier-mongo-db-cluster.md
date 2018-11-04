@@ -1,4 +1,7 @@
-# Setting up a free-tier mongo-db cluster
+We are going to learn the following by the time we reach the end of this page:
+* Set up a free-tier mongo cloud account
+* Set up a user to provide access with.
+* Try out a few commands using the mongo-db shell.
 
 * Following the awesome documentation of mongo-db, I opened a [free-tier mongo-db account](https://docs.mongodb.com/manual/tutorial/atlas-free-tier-setup/) to experiment with the usages of the mongo-db functionality. 
 
